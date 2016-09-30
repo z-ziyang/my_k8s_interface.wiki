@@ -15,7 +15,8 @@ ExecStart=/usr/bin/docker daemon --insecure-registry="my.registry.cn:5000" -s de
           $ADD_REGISTRY \
           $BLOCK_REGISTRY \
           $INSECURE_REGISTRY
-
+修改配置
+vim /etc/sysconfig/docker 
 
 参考修改文章：
 http://www.cnblogs.com/lienhua34/p/4922130.html
